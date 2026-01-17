@@ -1,0 +1,58 @@
+﻿Core/bin
+WebAPI/bin
+WebAPI/obj
+Core/obj
+DataAccessLayer/obj
+DataAccessLayer/bin
+.vs/
+
+
+# Build output
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Temporary files
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+*.cache
+*.pdb
+
+# ASP.NET files
+*.dbmdl
+*.dbml
+*.bak
+*.sql
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet packages (optional if using `packages.config`)
+packages/
+
+# Dotnet-generated
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+
+# Publish outputs
+**/publish/
+**/out/
+
+# Environment
+.env
+.env.*
